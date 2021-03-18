@@ -1,2 +1,2 @@
 - Change BMP388 Sea Level to that of measured HPA of the sensor
-- 
+- Check battery level of Arduino Battery and Stepper Motor Batteries
